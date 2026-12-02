@@ -509,7 +509,7 @@ const GLANCE = [
   { value: "43", label: "Minerals from orbit" },
   { value: "8", label: "AI engines" },
   { value: "NVIDIA", label: "Inception member" },
-  { value: "Patent", label: "Pending" },
+  { value: "10+", label: "Wyoming targets" },
 ];
 
 const PILLARS = [

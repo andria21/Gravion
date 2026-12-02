@@ -9,7 +9,6 @@ import {
   ClipboardCheck,
   Cpu,
   Crosshair,
-  Database,
   Eye,
   Globe,
   History,
@@ -20,7 +19,6 @@ import {
   RefreshCw,
   Route,
   Satellite,
-  ShieldCheck,
   SlidersHorizontal
 } from "lucide-react";
 import Image from "next/image";
@@ -123,24 +121,6 @@ export default function Home() {
             </div>
           </Reveal>
 
-          <Reveal delay={0.45}>
-            <div className="mt-14 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground/80">
-              <span className="inline-flex items-center gap-1.5">
-                <ShieldCheck className="w-3 h-3 text-primary" />
-                Patent Pending - 63/791, 903
-              </span>
-              <span className="hidden sm:inline text-primary/30">/</span>
-              <span className="inline-flex items-center gap-1.5">
-                <ClipboardCheck className="w-3 h-3 text-primary" />
-                Confirmation - 4990
-              </span>
-              <span className="hidden sm:inline text-primary/30">/</span>
-              <span className="inline-flex items-center gap-1.5">
-                <Database className="w-3 h-3 text-primary" />
-                Patent Center - 70089816
-              </span>
-            </div>
-          </Reveal>
         </div>
 
         {/* Scroll cue */}
@@ -258,7 +238,7 @@ export default function Home() {
       </section>
 
       <HomeUseCases />
-      {/* Stats & Patent Section */}
+      {/* Traction Section */}
       <section className="py-24 bg-card/30 border-y border-white/5">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
