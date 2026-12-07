@@ -157,7 +157,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Footer />
         </div>
         <Toaster richColors position="top-right" />
-        {/* <ChatBot /> */}
+        <ChatBot />
       </body>
     </html>
   );
