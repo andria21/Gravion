@@ -153,6 +153,13 @@ export default function Home() {
               height={30}
               className="h-6 w-auto opacity-60 transition-opacity duration-300 hover:opacity-100"
             />
+            <Image
+              src="/nirvana-logos/nirvana-logo-color-white-text.png"
+              alt="Nirvana Labs"
+              width={154}
+              height={30}
+              className="h-7 w-auto opacity-60 transition-opacity duration-300 hover:opacity-100"
+            />
           </div>
         </div>
       </section>
@@ -292,6 +299,23 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
+
+                <div className="relative overflow-hidden bg-primary/5 border border-primary/20 rounded-lg p-5 pl-6 shadow-[0_0_15px_rgba(0,255,255,0.05)] transition-colors duration-300 hover:border-primary/40">
+                  <span className="absolute left-0 top-0 h-full w-0.5 bg-linear-to-b from-primary to-primary/0" />
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 shrink-0 w-2 h-2 rounded-full bg-primary animate-pulse" />
+                    <div>
+                      <h3 className="font-bold text-primary mb-1">
+                        Nirvana Labs — Compute Infrastructure Partner
+                      </h3>
+                      <p className="text-sm text-muted-foreground leading-relaxed">
+                        Cloud storage and CPU compute for storing and
+                        processing satellite imagery across Gravion&apos;s
+                        AI pipeline.
+                      </p>
+                    </div>
+                  </div>
+                </div>
               </div>
 
               <div className="grid grid-cols-3 gap-3 mt-8">
@@ -399,6 +423,30 @@ export default function Home() {
                     width={140}
                     height={60}
                     className="hover:grayscale-0 transition-all duration-300"
+                  />
+                </div>
+              </div>
+
+              {/* Nirvana Labs Recognition Block */}
+              <div className="mt-6 pt-6 border-t border-primary/10 flex flex-col md:flex-row items-center gap-6 text-left">
+                <div className="flex-1">
+                  <h3 className="text-sm font-bold text-primary mb-2 uppercase tracking-wider">
+                    Nirvana Labs Compute Partner
+                  </h3>
+                  <p className="text-xs text-muted-foreground leading-relaxed">
+                    Gravion relies on Nirvana Labs for cloud storage and CPU
+                    compute, supporting the storage, processing and analysis
+                    of satellite imagery across our multi-engine
+                    AI pipeline.
+                  </p>
+                </div>
+                <div className="shrink-0 self-start md:self-center mr-2">
+                  <Image
+                    src="/nirvana-logos/nirvana-logo-color-white-text.png"
+                    alt="Nirvana Labs Compute Partner"
+                    width={140}
+                    height={4}
+                    className="h-8 w-auto"
                   />
                 </div>
               </div>

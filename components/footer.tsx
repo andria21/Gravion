@@ -39,6 +39,13 @@ export default function Footer() {
                   height={40}
                   className="hover:grayscale-0 transition-all duration-300"
                 />
+                <Image
+                  src="/nirvana-logos/nirvana-logo-color-white-text.png"
+                  alt="Nirvana Labs"
+                  width={140}
+                  height={27}
+                  className="h-8 w-auto mt-2"
+                />
               </div>
             </div>
             <p className="text-xs text-muted-foreground mt-4">
